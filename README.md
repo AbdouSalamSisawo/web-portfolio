@@ -1,6 +1,6 @@
 # Web portfolio
 
-My freelance web development portfolio: https://abdousalamsisawo.github.io/web-portfolio/
+My freelance web development portfolio: https://web.asisawo.tech/
 
 It has six projects. Five are concept sites for restaurants and caterers, with sample names and prices. The sixth is the voting site I built for the 2026 SBSS student election at Albukhary International University.
 
