@@ -124,3 +124,6 @@ h1,h2,h3{text-wrap:balance}
 }
 @media(max-width:350px){.links a:first-child{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.steps.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.steps.three{grid-template-columns:minmax(0,1fr);gap:24px}}
